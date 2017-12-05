@@ -11,7 +11,7 @@ if refusal port 80 or you have errors :
 
 
 ```bash
-   curl https://gitlab.com/snippets/1687532/raw | sudo bash -e
+   wget https://gitlab.com/snippets/1687532/raw; sudo bash raw
 ```
 
 
