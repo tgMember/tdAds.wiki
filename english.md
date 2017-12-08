@@ -25,7 +25,8 @@ if refusal port 80 or you have errors :
  
  # Put your User-Id
  ## Select robot mod(api/cli)
- ### Enter token Or phone number & confirmation code
+ ### Enter token Or phone number & confirmation code 
+ #### you must insert phone number with out space (example: +15053458697)
 ```
 
 you can replace 1~9 for more robots.
