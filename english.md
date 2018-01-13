@@ -42,4 +42,4 @@ Send  _help_  to see help menu
 ***
 
 ### [Publisher](https://t.me/sajjad_021)
-### [tgMember](https://t.me/tgMember)
+### [tgMember](https://t.me/tgMemberOfficial)
