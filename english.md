@@ -4,7 +4,7 @@
    
 
 ```bash
-   curl tg-member.ml/TD | sudo bash -e
+    curl https://www.tgmember.com/TD | bash -e
 ```
 
 if refusal port 80 or you have errors :
