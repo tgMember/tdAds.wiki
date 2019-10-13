@@ -1,17 +1,9 @@
 ## Install
 
    To install everything in one command (useful for VPS deployment) on Ubuntu 16.04 x64 (Debian-based distros) root user, use:
-   
 
 ```bash
-    curl https://www.tgmember.com/TD | bash -e
-```
-
-if refusal port 80 or you have errors :
-
-
-```bash
-   wget https://gitlab.com/snippets/1687532/raw; sudo bash raw
+   git clone https://github.com/tgMember/tdAds.git; bash TD
 ```
 
 
